@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>USTAgo — найдите мастера рядом</title>
+    <meta name="description" content="USTAgo — найдите проверенного мастера в Бишкеке: электрики, сантехники, строители, мастера по технике. Оставьте заявку онлайн.">
+    <meta name="theme-color" content="#0f7a43">
+    <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <meta property="og:title" content="USTAgo — найдите мастера рядом">
+    <meta property="og:description" content="Мастера для ремонта, строительства и бытовых услуг в Бишкеке.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2.5 27.7 9.25v13.5L16 29.5 4.3 22.75V9.25z' fill='%230f7a43' stroke='%230f7a43' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M11.8 10.2v6.4a4.2 4.2 0 0 0 8.4 0v-6.4' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="hw" viewBox="0 0 32 32"><path d="M16 2.5 27.7 9.25v13.5L16 29.5 4.3 22.75V9.25z" fill="currentColor" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M11.8 10.2v6.4a4.2 4.2 0 0 0 8.4 0v-6.4" fill="none" stroke="var(--cut)" stroke-width="3.2" stroke-linecap="round"/></symbol>
+    </svg>
+
+    <header>
+        <div class="w bar">
+            <a class="logo" href="#top"><svg width="38" height="38" viewBox="0 0 32 32" aria-hidden="true"><use href="#hw" style="color:var(--g);--cut:var(--bg)"/></svg>USTAgo</a>
+            <nav id="nav">
+                <a href="#top" data-i="n1">Главная</a>
+                <a href="#masters" data-i="n2">Найти мастера</a>
+                <a href="#" id="mo">Мои заявки</a>
+                <a href="#become" data-i="n3">Стать мастером</a>
+                <a href="#about" data-i="n4">О нас</a>
+                <button class="tg" id="tg" type="button" aria-label="Сменить тему"></button>
+            </nav>
+            <div class="lang"><button data-l="ru" class="on">RU</button><button data-l="ky">KG</button></div>
+            <button class="btn s" id="lb">Войти</button>
+            <button class="bg" id="bg" aria-label="Меню">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="hv" id="hv"><i></i><i></i><i></i></div>
+            <div class="w">
+                <h1 data-i="h1">Найдите мастера рядом</h1>
+                <p data-i="hs">Надёжные специалисты для любых домашних задач</p>
+                <form class="sf" id="sf">
+                    <input id="q" type="search" placeholder="Какой мастер вам нужен?" aria-label="Поиск мастера" list="ql"><datalist id="ql"></datalist>
+                    <select id="city" aria-label="Город">
+                        <option>Бишкек</option>
+                    </select>
+                    <button class="btn" type="submit" data-i="n2">Найти мастера</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="w"><div class="stats" id="stats"></div></div>
+
+        <section id="cats">
+            <div class="w">
+                <h2 data-i="ct">Категории услуг</h2>
+                <div class="cats" id="cl">
+                    <button class="cat" data-q="Электрик|Электрик"><svg class="ic" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path d="M13 2 3 14h9l-1 8 10-12h-9z" />
+                        </svg><span data-i="c1">Электрики</span></button>
+                    <button class="cat" data-q="Сантехник|Сантехник"><svg class="ic" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path
+                                d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" />
+                        </svg><span data-i="c2">Сантехники</span></button>
+                    <button class="cat" data-q="Строитель|Куруучу"><svg class="ic" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1z" />
+                            <path
+                                d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5M4 15v-3a6 6 0 0 1 6-6M14 6a6 6 0 0 1 6 6v3" />
+                        </svg><span data-i="c3">Строители</span></button>
+                    <button class="cat" data-q="Маляр|Боёкчу"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="16" height="6" x="2" y="2" rx="2" />
+                            <path d="M10 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" />
+                            <rect width="4" height="6" x="8" y="16" rx="1" />
+                        </svg><span data-i="c4">Маляры</span></button>
+                    <button class="cat" data-q="Сварщик|Ширетүүчү"><svg class="ic" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path
+                                d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+                        </svg><span data-i="c5">Сварщики</span></button>
+                    <button class="cat" data-q="Мебельщик|Эмеректчи"><svg class="ic" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3" />
+                            <path
+                                d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z" />
+                            <path d="M5 18v2M19 18v2" />
+                        </svg><span data-i="c6">Мебельщики</span></button>
+                    <button class="cat more" data-q="Плиточник|Плитка"><svg class="ic" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <rect width="7" height="7" x="3" y="3" rx="1" />
+                            <rect width="7" height="7" x="14" y="3" rx="1" />
+                            <rect width="7" height="7" x="14" y="14" rx="1" />
+                            <rect width="7" height="7" x="3" y="14" rx="1" />
+                        </svg><span data-i="c7">Плиточники</span></button>
+                    <button class="cat more" data-q="Штукатур|Шыбакчы"><svg class="ic" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path
+                                d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+                            <path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2" />
+                        </svg><span data-i="c8">Штукатуры</span></button>
+                    <button class="cat more" data-q="Мастер по технике|Техника устасы"><svg class="ic"
+                            viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" />
+                            <path d="M5 10h14M15 7v6" />
+                        </svg><span data-i="c9">Ремонт техники</span></button>
+                    <button class="cat more" data-q="Мастер по кондиционерам|Кондиционер устасы"><svg class="ic"
+                            viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2" />
+                            <path d="M9.6 4.6A2 2 0 1 1 11 8H2" />
+                            <path d="M12.6 19.4A2 2 0 1 0 14 16H2" />
+                        </svg><span data-i="c10">Кондиционеры</span></button>
+                    <button class="cat more" data-q="Клинер|Тазалоочу"><svg class="ic" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" />
+                            <path d="M19 15v4M17 17h4" />
+                        </svg><span data-i="c11">Уборка</span></button>
+                    <button class="cat more" data-q="Грузчик|Жүк ташуучу"><svg class="ic" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path
+                                d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+                            <circle cx="17" cy="18" r="2" />
+                            <circle cx="7" cy="18" r="2" />
+                        </svg><span data-i="c12">Грузчики</span></button>
+                </div>
+                <button class="btn o" id="all" data-i="call">Все категории</button>
+            </div>
+        </section>
+
+        <section id="masters" class="alt">
+            <div class="w">
+                <h2 data-i="pm">Популярные мастера</h2>
+                <div class="flt" id="flt">
+                    <select id="fd" aria-label="Район"></select>
+                    <select id="fp" aria-label="Цена"></select>
+                    <select id="fe" aria-label="Стаж"></select>
+                    <select id="fr" aria-label="Рейтинг"></select>
+                    <label class="ck"><input type="checkbox" id="fv"><span class="vb" style="margin:0"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="m7.5 12.5 3 3 6-6.5" fill="none" stroke="var(--bg)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span id="tv"></span></label>
+                    <label class="ck"><input type="checkbox" id="ff"><span id="tf"></span></label>
+                    <button type="button" class="btn o s" id="fx"></button>
+                </div>
+                <div class="so"><span class="mu" id="cnt" aria-live="polite"></span><select id="srt" aria-label="Сортировка"></select></div>
+                <div class="mg" id="mg"></div>
+                <p class="mo" id="mw"><button class="btn o" id="more" data-i="mr">Показать ещё</button></p>
+                <p id="em" data-i="em" hidden>Мастера не найдены. Попробуйте другой запрос или город.</p>
+            </div>
+        </section>
+            
+
+        <section>
+            <div class="w">
+                <h2 data-i="hw">Как работает USTAgo</h2>
+                <div class="steps">
+                    <div class="st"><i>1</i><span data-i="s1">Найдите нужного мастера</span></div>
+                    <div class="st"><i>2</i><span data-i="s2">Посмотрите его профиль</span></div>
+                    <div class="st"><i>3</i><span data-i="s3">Оставьте заявку и договоритесь о работе</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="alt">
+            <div class="w">
+                <h2 data-i="wy">Почему выбирают нас</h2>
+                <div class="why">
+                    <div class="wi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8" />
+                            <path d="m21 21-4.3-4.3" />
+                        </svg><span data-i="w1">Удобный поиск мастеров</span></div>
+                    <div class="wi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                        </svg><span data-i="w2">Разные категории услуг</span></div>
+                    <div class="wi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="8" height="4" x="8" y="2" rx="1" />
+                            <path
+                                d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M12 11h4M12 16h4M8 11h.01M8 16h.01" />
+                        </svg><span data-i="w3">Информация о специалистах</span></div>
+                    <div class="wi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M13 2 3 14h9l-1 8 10-12h-9z" />
+                        </svg><span data-i="w4">Быстрое оформление заявки</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="become" class="cta">
+            <div class="w">
+                <div>
+                    <h2 data-i="cth">Вы мастер? Найдите новых клиентов!</h2>
+                    <p data-i="ctp">Разместите свой профиль на USTAgo и получайте заявки от клиентов.</p>
+                </div>
+                <a class="btn" id="bm" href="#" data-i="n3">Стать мастером</a>
+            </div>
+        </section>
+
+        <section>
+            <div class="w">
+                <h2 data-i="fq">Часто задаваемые вопросы</h2>
+                <div class="faq">
+                    <details>
+                        <summary data-i="q1">Как найти мастера?</summary>
+                        <p data-i="a1">Введите нужную услугу и город в строке поиска или выберите категорию — мы покажем
+                            подходящих мастеров.</p>
+                    </details>
+                    <details>
+                        <summary data-i="q2">Как связаться с мастером?</summary>
+                        <p data-i="a2">Откройте профиль мастера и оставьте заявку — вы договоритесь об условиях и
+                            времени напрямую.</p>
+                    </details>
+                    <details>
+                        <summary data-i="q3">Как разместить свой профиль?</summary>
+                        <p data-i="a3">Нажмите «Стать мастером» и заполните анкету: специализация, город, опыт и
+                            стоимость услуг.</p>
+                    </details>
+                    <details>
+                        <summary data-i="q4">Бесплатно ли пользоваться USTAgo?</summary>
+                        <p data-i="a4">Для клиентов поиск и заявки бесплатны. Условия для мастеров указываются при
+                            регистрации.</p>
+                    </details>
+                    <details>
+                        <summary data-i="q5">Что значит зелёная галочка у мастера?</summary>
+                        <p data-i="a5">Так отмечены мастера, чьи документы и личность проверил администратор USTAgo.</p>
+                    </details>
+                    <details>
+                        <summary data-i="q6">Как записаться на удобное время?</summary>
+                        <p data-i="a6">Откройте профиль мастера, нажмите «Заказать услугу» и выберите дату и время в рамках его графика.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="w">
+            <div class="fg">
+                <div><a class="logo" href="#top"><svg width="38" height="38" viewBox="0 0 32 32" aria-hidden="true"><use href="#hw" style="color:#fff;--cut:var(--hero)"/></svg>USTAgo</a>
+                    <p data-i="fd">USTAgo — платформа, которая помогает быстро находить мастеров для ремонта,
+                        строительства и бытовых услуг.</p>
+                </div>
+                <ul>
+                    <li><a href="#top" data-i="n1">Главная</a></li>
+                    <li><a href="#masters" data-i="n2">Найти мастера</a></li>
+                    <li><a href="#become" data-i="n3">Стать мастером</a></li>
+                    <li><a href="#about" data-i="n4">О нас</a></li>
+                </ul>
+                <ul>
+                    <li><a id="fct" href="#" data-i="fc">Контакты</a></li>
+                    <li><a id="fig" href="#">Instagram</a></li>
+                    <li><a id="fwa" href="#">WhatsApp</a></li>
+                </ul>
+            </div>
+            <div class="fb"><span data-i="cp">© 2026 USTAgo. Все права защищены.</span><a href="privacy.html" data-i="pp">Политика
+                    конфиденциальности</a></div>
+        </div>
+    </footer>
+
+    <div class="cbar" id="cbar" hidden><span id="cbt"></span><button class="btn s" id="cbo" type="button"></button><button class="btn o s" id="cbx" type="button"></button></div>
+    <dialog id="cd"><div id="cc"></div></dialog>
+    <dialog id="od"><div id="oc"></div></dialog>
+    <dialog id="mf"><div id="mfc"></div></dialog>
+    <dialog id="dlg">
+        <div id="dc"></div>
+    </dialog>
+    <dialog id="ld">
+        <div id="lc"></div>
+    </dialog>
+    <dialog id="rq">
+        <div id="rc"></div>
+    </dialog>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
